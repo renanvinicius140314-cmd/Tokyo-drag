@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="64" fill="#090d16"/>
+  <rect x="24" y="24" width="464" height="464" rx="48" fill="none" stroke="#1e293b" stroke-width="8"/>
+  <!-- Neon Skyline Accent -->
+  <rect x="64" y="130" width="384" height="6" fill="#0ea5e9"/>
+  <rect x="64" y="376" width="384" height="6" fill="#f43f5e"/>
+  <!-- Pixel JDM Silhouette -->
+  <path d="M96 292 L116 256 L176 248 L224 212 L324 212 L372 248 L412 258 L416 292 Z" fill="#1258dc"/>
+  <path d="M186 248 L228 218 L316 218 L354 248 Z" fill="#0f172a"/>
+  <rect x="88" y="264" width="24" height="10" fill="#f43f5e"/>
+  <rect x="396" y="268" width="20" height="10" fill="#fde047"/>
+  <!-- Wing -->
+  <rect x="92" y="228" width="36" height="8" fill="#1258dc"/>
+  <rect x="108" y="236" width="8" height="14" fill="#0f172a"/>
+  <!-- Wheels -->
+  <circle cx="164" cy="296" r="32" fill="#0f172a" stroke="#94a3b8" stroke-width="6"/>
+  <circle cx="164" cy="296" r="14" fill="#64748b"/>
+  <circle cx="348" cy="296" r="32" fill="#0f172a" stroke="#94a3b8" stroke-width="6"/>
+  <circle cx="348" cy="296" r="14" fill="#64748b"/>
+  <!-- Text -->
+  <text x="256" y="108" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="44" fill="#38bdf8" letter-spacing="4">TOKYO</text>
+  <text x="256" y="438" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="42" fill="#f43f5e" letter-spacing="4">DRAG</text>
+</svg>
